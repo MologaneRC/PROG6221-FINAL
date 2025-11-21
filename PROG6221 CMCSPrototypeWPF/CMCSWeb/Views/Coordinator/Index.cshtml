@@ -1,0 +1,53 @@
+@model IEnumerable<Claim>
+@{
+    ViewData["Title"] = "Pending Claims";
+}
+
+<h2>Pending Claims for Review</h2>
+<hr />
+
+@if (Model.Any())
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Claim ID</th>
+                <th>Lecturer</th>
+                <th>Month</th>
+                <th>Total Hours</th>
+                <th>Total Amount</th>
+                <th>Status</th>
+                <th>Submitted</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var claim in Model)
+            {
+                <tr>
+                    <td>@claim.ClaimId</td>
+                    <td>@claim.Lecturer.FullName</td>
+                    <td>@claim.ClaimMonth</td>
+                    <td>@claim.TotalHours.ToString("F2")</td>
+                    <td>R @claim.TotalAmount.ToString("F2")</td>
+                    <td>
+                        <span class="badge bg-info">@claim.Status</span>
+                    </td>
+                    <td>@claim.CreatedDate.ToString("yyyy-MM-dd")</td>
+                    <td>
+                        <a asp-action="Details" asp-route-id="@claim.ClaimId" class="btn btn-sm btn-info">Review</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <div class="alert alert-info">
+        No pending claims at this time.
+    </div>
+}
+
+
+

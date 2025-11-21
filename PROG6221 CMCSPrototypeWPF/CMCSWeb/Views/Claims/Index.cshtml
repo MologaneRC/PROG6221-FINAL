@@ -1,0 +1,70 @@
+@model IEnumerable<Claim>
+@{
+    ViewData["Title"] = "My Claims";
+}
+
+<h2>My Claims</h2>
+<p>
+    <a asp-action="Create" class="btn btn-primary">Submit New Claim</a>
+</p>
+
+@if (Model.Any())
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Claim ID</th>
+                <th>Month</th>
+                <th>Total Hours</th>
+                <th>Total Amount</th>
+                <th>Status</th>
+                <th>Submitted</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var claim in Model)
+            {
+                <tr>
+                    <td>@claim.ClaimId</td>
+                    <td>@claim.ClaimMonth</td>
+                    <td>@claim.TotalHours.ToString("F2")</td>
+                    <td>R @claim.TotalAmount.ToString("F2")</td>
+                    <td>
+                        <span class="badge @GetStatusBadgeClass(claim.Status)">
+                            @claim.Status
+                        </span>
+                    </td>
+                    <td>@claim.CreatedDate.ToString("yyyy-MM-dd")</td>
+                    <td>
+                        <a asp-action="Details" asp-route-id="@claim.ClaimId" class="btn btn-sm btn-info">View</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <div class="alert alert-info">
+        You haven't submitted any claims yet. <a asp-action="Create">Create your first claim</a>.
+    </div>
+}
+
+@functions {
+    string GetStatusBadgeClass(ClaimStatus status)
+    {
+        return status switch
+        {
+            ClaimStatus.Submitted => "bg-secondary",
+            ClaimStatus.UnderReview => "bg-info",
+            ClaimStatus.ApprovedByCoordinator => "bg-primary",
+            ClaimStatus.Approved => "bg-success",
+            ClaimStatus.RejectedByCoordinator or ClaimStatus.Rejected => "bg-danger",
+            _ => "bg-secondary"
+        };
+    }
+}
+
+
+

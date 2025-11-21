@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB10B042-F918-4AA3-BFC8-9CA64D0D81BD}|CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf.test\\claimservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB10B042-F918-4AA3-BFC8-9CA64D0D81BD}|CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj|solutionrelative:cmcsprototypewpf.test\\claimservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB10B042-F918-4AA3-BFC8-9CA64D0D81BD}|CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf.test\\cmcsprototypewpf.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DB10B042-F918-4AA3-BFC8-9CA64D0D81BD}|CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj|solutionrelative:cmcsprototypewpf.test\\cmcsprototypewpf.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB10B042-F918-4AA3-BFC8-9CA64D0D81BD}|CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf.test\\cmcsprototypewpf.test.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DB10B042-F918-4AA3-BFC8-9CA64D0D81BD}|CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj|solutionrelative:cmcsprototypewpf.test\\cmcsprototypewpf.test.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB10B042-F918-4AA3-BFC8-9CA64D0D81BD}|CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf.test\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB10B042-F918-4AA3-BFC8-9CA64D0D81BD}|CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj|solutionrelative:cmcsprototypewpf.test\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\repositories\\jsonclaimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\repositories\\jsonclaimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\models\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\models\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\repositories\\iclaimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\repositories\\iclaimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\viewmodels\\coordinatorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\viewmodels\\coordinatorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\coordinatorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\coordinatorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\coordinatorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\coordinatorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\newclaimwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\newclaimwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\newclaimwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\newclaimwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|c:\\users\\rc_student_lab\\desktop\\cmcsprototypewpf\\cmcsprototypewpf\\models\\claimstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361EF8B7-2D51-4DFA-9C3F-25D42C15A5BC}|CMCSPrototypeWPF\\CMCSPrototypeWPF.csproj|solutionrelative:cmcsprototypewpf\\models\\claimstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CMCSPrototypeWPF.Test.csproj",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj",
+              "RelativeToolTip": "CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T20:50:24.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CMCSPrototypeWPF.Test",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj",
+              "RelativeToolTip": "CMCSPrototypeWPF.Test\\CMCSPrototypeWPF.Test.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T20:49:34.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClaimServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF.Test\\ClaimServiceTests.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF.Test\\ClaimServiceTests.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF.Test\\ClaimServiceTests.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF.Test\\ClaimServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:47:00.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF.Test\\Test1.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF.Test\\Test1.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF.Test\\Test1.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF.Test\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:46:10.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JsonClaimRepository.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\Repositories\\JsonClaimRepository.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\Repositories\\JsonClaimRepository.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\Repositories\\JsonClaimRepository.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF\\Repositories\\JsonClaimRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:22:31.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IClaimRepository.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\Repositories\\IClaimRepository.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\Repositories\\IClaimRepository.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\Repositories\\IClaimRepository.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF\\Repositories\\IClaimRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:21:52.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CoordinatorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\ViewModels\\CoordinatorViewModel.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\ViewModels\\CoordinatorViewModel.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\ViewModels\\CoordinatorViewModel.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF\\ViewModels\\CoordinatorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:20:58.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClaimService.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\Services\\ClaimService.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\Services\\ClaimService.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\Services\\ClaimService.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF\\Services\\ClaimService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:19:42.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CoordinatorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\CoordinatorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\CoordinatorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\CoordinatorWindow.xaml.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF\\CoordinatorWindow.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvz0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:16:49.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Claim.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\Models\\Claim.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\Models\\Claim.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\Models\\Claim.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF\\Models\\Claim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:01:29.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CoordinatorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\CoordinatorWindow.xaml",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\CoordinatorWindow.xaml",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\CoordinatorWindow.xaml",
+              "RelativeToolTip": "CMCSPrototypeWPF\\CoordinatorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T20:16:39.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NewClaimWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\NewClaimWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\NewClaimWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\NewClaimWindow.xaml.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF\\NewClaimWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:16:14.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvykAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:15:42.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\MainWindow.xaml",
+              "RelativeToolTip": "CMCSPrototypeWPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T20:14:41.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClaimStatus.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\Models\\ClaimStatus.cs",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\Models\\ClaimStatus.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\Models\\ClaimStatus.cs",
+              "RelativeToolTip": "CMCSPrototypeWPF\\Models\\ClaimStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:11:49.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NewClaimWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\NewClaimWindow.xaml",
+              "RelativeDocumentMoniker": "CMCSPrototypeWPF\\NewClaimWindow.xaml",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\CMCSPrototypeWPF\\CMCSPrototypeWPF\\NewClaimWindow.xaml",
+              "RelativeToolTip": "CMCSPrototypeWPF\\NewClaimWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T20:01:29.101Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

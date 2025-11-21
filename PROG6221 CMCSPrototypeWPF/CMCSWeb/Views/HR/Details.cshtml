@@ -1,0 +1,67 @@
+@model Claim
+@{
+    ViewData["Title"] = "Claim Details";
+}
+
+<h2>Claim Details #@Model.ClaimId</h2>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <dl class="row">
+            <dt class="col-sm-4">Lecturer:</dt>
+            <dd class="col-sm-8">@Model.Lecturer.FullName (@Model.Lecturer.Email)</dd>
+            
+            <dt class="col-sm-4">Month:</dt>
+            <dd class="col-sm-8">@Model.ClaimMonth</dd>
+            
+            <dt class="col-sm-4">Status:</dt>
+            <dd class="col-sm-8">
+                <span class="badge bg-success">@Model.Status</span>
+            </dd>
+            
+            <dt class="col-sm-4">Total Hours:</dt>
+            <dd class="col-sm-8">@Model.TotalHours.ToString("F2")</dd>
+            
+            <dt class="col-sm-4">Total Amount:</dt>
+            <dd class="col-sm-8">R @Model.TotalAmount.ToString("F2")</dd>
+            
+            <dt class="col-sm-4">Approved:</dt>
+            <dd class="col-sm-8">@(Model.ApprovedByManagerDate?.ToString("yyyy-MM-dd HH:mm") ?? "N/A")</dd>
+        </dl>
+    </div>
+</div>
+
+<h4>Claim Items</h4>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Module</th>
+            <th>Date</th>
+            <th>Hours</th>
+            <th>Rate</th>
+            <th>Amount</th>
+            <th>Notes</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Items)
+        {
+            <tr>
+                <td>@item.Module</td>
+                <td>@item.WorkDate.ToString("yyyy-MM-dd")</td>
+                <td>@item.Hours.ToString("F2")</td>
+                <td>R @item.HourlyRate.ToString("F2")</td>
+                <td>R @item.Amount.ToString("F2")</td>
+                <td>@item.Notes</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</div>
+
+
+

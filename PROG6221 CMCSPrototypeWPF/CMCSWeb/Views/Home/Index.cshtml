@@ -1,0 +1,75 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Contract Monthly Claim System (CMCS)</h1>
+    <p class="lead">Streamline submitting, verifying, approving, and processing monthly claims</p>
+    
+    @if (!User.Identity?.IsAuthenticated == true)
+    {
+        <div class="mt-4">
+            <a asp-controller="Account" asp-action="Login" class="btn btn-primary btn-lg">Login to Continue</a>
+        </div>
+    }
+    else
+    {
+        <div class="mt-4">
+            <p>Welcome, @User.Identity.Name!</p>
+            @if (User.IsInRole("Lecturer"))
+            {
+                <a asp-controller="Claims" asp-action="Index" class="btn btn-primary">View My Claims</a>
+            }
+            else if (User.IsInRole("ProgrammeCoordinator"))
+            {
+                <a asp-controller="Coordinator" asp-action="Index" class="btn btn-primary">Review Pending Claims</a>
+            }
+            else if (User.IsInRole("AcademicManager"))
+            {
+                <a asp-controller="Manager" asp-action="Index" class="btn btn-primary">Review Claims</a>
+            }
+            else if (User.IsInRole("HR"))
+            {
+                <a asp-controller="HR" asp-action="Index" class="btn btn-primary">View Approved Claims</a>
+            }
+        </div>
+    }
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">For Lecturers</h5>
+                <p class="card-text">Submit monthly claims with automatic calculation of hours and payments.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">For Coordinators</h5>
+                <p class="card-text">Review and approve claims submitted by lecturers.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">For Managers</h5>
+                <p class="card-text">Final approval of claims after coordinator review.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">For HR</h5>
+                <p class="card-text">Generate reports and manage lecturer information.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+

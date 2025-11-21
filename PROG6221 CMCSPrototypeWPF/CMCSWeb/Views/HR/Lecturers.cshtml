@@ -1,0 +1,45 @@
+@model IEnumerable<ApplicationUser>
+@{
+    ViewData["Title"] = "Manage Lecturers";
+}
+
+<h2>Manage Lecturers</h2>
+<hr />
+
+@if (Model.Any())
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Full Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Contact Number</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var lecturer in Model)
+            {
+                <tr>
+                    <td>@lecturer.FullName</td>
+                    <td>@lecturer.Email</td>
+                    <td>@lecturer.PhoneNumber</td>
+                    <td>@lecturer.ContactNumber</td>
+                    <td>
+                        <a asp-action="EditLecturer" asp-route-id="@lecturer.Id" class="btn btn-sm btn-primary">Edit</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <div class="alert alert-info">
+        No lecturers found.
+    </div>
+}
+
+
+

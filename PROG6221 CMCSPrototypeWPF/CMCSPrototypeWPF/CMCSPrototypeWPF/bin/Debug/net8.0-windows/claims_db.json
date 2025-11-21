@@ -1,0 +1,92 @@
+[
+  {
+    "ClaimId": 1,
+    "Lecturer": {
+      "FullName": "Dr. Jane Smith",
+      "Role": "Lecturer"
+    },
+    "ClaimMonth": "2025-09",
+    "TotalHours": 8,
+    "TotalAmount": 800,
+    "Status": 3,
+    "Items": [],
+    "Documents": []
+  },
+  {
+    "ClaimId": 2,
+    "Lecturer": {
+      "FullName": "Dr. Jane Smith",
+      "Role": "Lecturer"
+    },
+    "ClaimMonth": "2025-08",
+    "TotalHours": 12,
+    "TotalAmount": 1200,
+    "Status": 4,
+    "Items": [],
+    "Documents": []
+  },
+  {
+    "ClaimId": 3,
+    "Lecturer": {
+      "FullName": "Dr. Jane Smith",
+      "Role": "Lecturer"
+    },
+    "ClaimMonth": "2025-10",
+    "TotalHours": 6,
+    "TotalAmount": 640,
+    "Status": 3,
+    "Items": [
+      {
+        "Description": "Lecture: Advanced Topics",
+        "Hours": 2,
+        "HourlyRate": 120,
+        "Amount": 240
+      },
+      {
+        "Description": "Tutorial: Lab",
+        "Hours": 2,
+        "HourlyRate": 100,
+        "Amount": 200
+      },
+      {
+        "Description": null,
+        "Hours": 0,
+        "HourlyRate": 0,
+        "Amount": 0
+      },
+      {
+        "Description": "Lecture: Beginner Topics",
+        "Hours": 2,
+        "HourlyRate": 100,
+        "Amount": 200
+      }
+    ],
+    "Documents": []
+  },
+  {
+    "ClaimId": 4,
+    "Lecturer": {
+      "FullName": "Dr. Jane Smith",
+      "Role": "Lecturer"
+    },
+    "ClaimMonth": "2025-10",
+    "TotalHours": 4,
+    "TotalAmount": 440,
+    "Status": 0,
+    "Items": [
+      {
+        "Description": "Lecture: Advanced Topics",
+        "Hours": 2,
+        "HourlyRate": 120,
+        "Amount": 240
+      },
+      {
+        "Description": "Tutorial: Lab",
+        "Hours": 2,
+        "HourlyRate": 100,
+        "Amount": 200
+      }
+    ],
+    "Documents": []
+  }
+]

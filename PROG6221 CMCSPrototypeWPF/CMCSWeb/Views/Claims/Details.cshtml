@@ -1,0 +1,104 @@
+@model Claim
+@{
+    ViewData["Title"] = "Claim Details";
+}
+
+<h2>Claim Details</h2>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <dl class="row">
+            <dt class="col-sm-4">Claim ID:</dt>
+            <dd class="col-sm-8">@Model.ClaimId</dd>
+            
+            <dt class="col-sm-4">Month:</dt>
+            <dd class="col-sm-8">@Model.ClaimMonth</dd>
+            
+            <dt class="col-sm-4">Status:</dt>
+            <dd class="col-sm-8">
+                <span class="badge @GetStatusBadgeClass(Model.Status)">
+                    @Model.Status
+                </span>
+            </dd>
+            
+            <dt class="col-sm-4">Total Hours:</dt>
+            <dd class="col-sm-8">@Model.TotalHours.ToString("F2")</dd>
+            
+            <dt class="col-sm-4">Total Amount:</dt>
+            <dd class="col-sm-8">R @Model.TotalAmount.ToString("F2")</dd>
+            
+            <dt class="col-sm-4">Submitted:</dt>
+            <dd class="col-sm-8">@Model.CreatedDate.ToString("yyyy-MM-dd HH:mm")</dd>
+            
+            @if (Model.ApprovedByCoordinatorDate.HasValue)
+            {
+                <dt class="col-sm-4">Coordinator Approved:</dt>
+                <dd class="col-sm-8">@Model.ApprovedByCoordinatorDate.Value.ToString("yyyy-MM-dd HH:mm")</dd>
+            }
+            
+            @if (Model.ApprovedByManagerDate.HasValue)
+            {
+                <dt class="col-sm-4">Manager Approved:</dt>
+                <dd class="col-sm-8">@Model.ApprovedByManagerDate.Value.ToString("yyyy-MM-dd HH:mm")</dd>
+            }
+            
+            @if (Model.RejectedDate.HasValue)
+            {
+                <dt class="col-sm-4">Rejected:</dt>
+                <dd class="col-sm-8">@Model.RejectedDate.Value.ToString("yyyy-MM-dd HH:mm")</dd>
+                <dt class="col-sm-4">Reason:</dt>
+                <dd class="col-sm-8">@Model.RejectionReason</dd>
+            }
+        </dl>
+    </div>
+</div>
+
+<h4>Claim Items</h4>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Module</th>
+            <th>Date</th>
+            <th>Hours</th>
+            <th>Rate</th>
+            <th>Amount</th>
+            <th>Notes</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Items)
+        {
+            <tr>
+                <td>@item.Module</td>
+                <td>@item.WorkDate.ToString("yyyy-MM-dd")</td>
+                <td>@item.Hours.ToString("F2")</td>
+                <td>R @item.HourlyRate.ToString("F2")</td>
+                <td>R @item.Amount.ToString("F2")</td>
+                <td>@item.Notes</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</div>
+
+@functions {
+    string GetStatusBadgeClass(ClaimStatus status)
+    {
+        return status switch
+        {
+            ClaimStatus.Submitted => "bg-secondary",
+            ClaimStatus.UnderReview => "bg-info",
+            ClaimStatus.ApprovedByCoordinator => "bg-primary",
+            ClaimStatus.Approved => "bg-success",
+            ClaimStatus.RejectedByCoordinator or ClaimStatus.Rejected => "bg-danger",
+            _ => "bg-secondary"
+        };
+    }
+}
+
+
+

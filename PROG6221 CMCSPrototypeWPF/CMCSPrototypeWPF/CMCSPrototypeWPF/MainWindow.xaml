@@ -1,0 +1,22 @@
+﻿<Window x:Class="CMCSPrototypeWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="CMCS - Lecturer Dashboard" Height="500" Width="880">
+    <DockPanel Margin="12">
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Top" Margin="0,0,0,8">
+            <TextBlock Text="Welcome, Dr. Jane Smith" FontSize="20" FontWeight="Bold" Margin="0,0,10,0"/>
+            <Button Content="New Claim" Width="120" Margin="10,0" Click="NewClaim_Click"/>
+            <Button Content="Open Coordinator" Width="150" Margin="10,0" Click="OpenCoordinator_Click"/>
+        </StackPanel>
+
+        <DataGrid x:Name="ClaimsGrid" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding ClaimId}" Width="60"/>
+                <DataGridTextColumn Header="Month" Binding="{Binding ClaimMonth}" Width="120"/>
+                <DataGridTextColumn Header="Hours" Binding="{Binding TotalHours}" Width="100"/>
+                <DataGridTextColumn Header="Amount" Binding="{Binding TotalAmount}" Width="120"/>
+                <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="150"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</Window>
